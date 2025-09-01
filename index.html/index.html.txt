@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coin Mining Net</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9ff;
+      color: #333;
+    }
+    header {
+      background: #1e40af;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #1e40af, #6d28d9);
+      color: white;
+    }
+    .hero h1 {
+      font-size: 2.5em;
+    }
+    .hero button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #facc15;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    .features, .pricing, .referrals, .about, .contact {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .features div {
+      display: inline-block;
+      width: 28%;
+      margin: 1%;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    table {
+      margin: 0 auto;
+      border-collapse: collapse;
+      width: 50%;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+    }
+    footer {
+      background: #1e40af;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Coin Mining Net</div>
+    <nav>
+      <a href="#">الرئيسية</a>
+      <a href="#about">عنّا</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>  <section class="hero">
+    <h1>شارك إنترنتك، اربح بسهولة</h1>
+    <button>ابدأ الآن</button>
+  </section>  <section class="features">
+    <div>
+      <h3>مشاركة الإنترنت</h3>
+      <p>شارك جزء بسيط من الإنترنت غير المستخدم.</p>
+    </div>
+    <div>
+      <h3>كسب المال</h3>
+      <p>تحصل على 1$ مقابل كل 10GB.</p>
+    </div>
+    <div>
+      <h3>سحوبات سريعة</h3>
+      <p>مرونة وسهولة في عمليات السحب.</p>
+    </div>
+  </section>  <section class="pricing">
+    <h2>الأسعار</h2>
+    <table>
+      <tr><th>الحجم</th><th>السعر</th></tr>
+      <tr><td>10GB</td><td>1$</td></tr>
+    </table>
+    <p>عمولة السحب: 5%</p>
+  </section>  <section class="referrals">
+    <h2>الإحالات</h2>
+    <p>اربح 10% من أرباح أي مستخدم تقوم بدعوته.</p>
+  </section>  <section class="about" id="about">
+    <h2>عن الشركة</h2>
+    <p>Coin Mining Net هي منصة وسيطة بين المستخدمين والشركات. نساعدك على تحقيق دخل إضافي من خلال مشاركة الإنترنت.</p>
+  </section>  <section class="contact" id="contact">
+    <h2>تواصل معنا</h2>
+    <p>البريد الإلكتروني: coinminingnet@gmail.com</p>
+    <p>الهاتف: +201500071497</p>
+  </section>  <footer>
+    <p>© 2025 Coin Mining Net. جميع الحقوق محفوظة.</p>
+  </footer>
+</body>
+</html>
